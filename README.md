@@ -1,4 +1,4 @@
-# Nama Toko
+# easy-onlinepos
 
 Toko online open source berbasis Laravel, dibuat untuk toko komputer namun mudah disesuaikan ke jenis toko lain.
 
@@ -74,4 +74,4 @@ Proyek masih awal. Saran dan laporan masalah lewat Issues sangat dibantu.
 
 ## Lisensi
 
-Belum ditentukan.
+Dirilis di bawah [MIT License](LICENSE).
